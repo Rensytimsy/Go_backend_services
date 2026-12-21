@@ -1,0 +1,32 @@
+# Packages in golang
+Every file in golang belong to a package eg Package main, which is the starting and execution point of go programs.
+
+## import "fmt"
+Used to print/log details on the terminal
+
+## variable hold one data type
+example int, bool, float64 and string
+
+## variable types
+var, const
+
+
+math.Round(x) to get a value rounded to the nearest 10 since 9.999 is not equal to 10 but 9
+[]rune("string") when needed to count human characters
+strings.TrimSpace
+strings.Builder
+range iterates/walks through a collection and returns index and element
+
+## formatting strings
+%s - strings
+%d - digits
+%f - floats
+%v - values
+%q - quotes
+
+
+## Error handling
+Go has no Exception.
+As a dev use the returned answers or answer to determine what you want
+reported as an error.
+nil -> it worked not-nil -> it did not work
