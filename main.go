@@ -1,39 +1,27 @@
 package main
 
-import (
-	"fmt"
-	"strings"
-    "bufio"
-    "os"
-)
+import "fmt"
+
+type Point struct {
+	X, Y int
+}
 
 func main() {
+	var x1, y1, x2, y2 int
+	fmt.Scan(&x1)
+	fmt.Scan(&y1)
+	fmt.Scan(&x2)
+	fmt.Scan(&y2)
+	
+    p1 := Point{X: x1, Y: y1}
+    p2 := Point{X: x2, Y: y2}
 
-	r := bufio.NewReader(os.Stdin)
-	line, _ := r.ReadString('\n')
-	words := strings.Fields(strings.TrimSpace(line))
-	counts := make(map[string]int)
+    dx := p2.X - p1.X
+    dy := p2.Y - p1.Y
 
-	// TODO: put every word of words into counts, then set these two numbers.
-	different := 0
-	once := 0
 
-    for _, word := range words {
-        counts[word]++
-    }
+    squared := (dx * dx + dy * dy)
 
-    for value, _ := range counts {
-        if counts[value] < 2 {
-            once += counts[value]
-        }
-    }
 
-    different += len(counts)
-
-	_ = words
-	_ = counts
-
-    
-	fmt.Println(different)
-	fmt.Println(once)
+	fmt.Println(squared)
 }

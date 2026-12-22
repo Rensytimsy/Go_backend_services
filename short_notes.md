@@ -39,7 +39,19 @@ e.g string[]{'h', 'e', 'l', 'l', 'o'}
 
 Slice exact values -> arr[1:3]
 
-## map
+# Data structures in golang
+
+## Slice
+Go has two ordered collections:
+    - An array's length is part of it's type and can never change;
+    - A struct is a growable view into an array.
+## Map
 stores values in a key value pair manner (key:value), and retrive the values
 using the key, takes O(1) time complexity.
 make(map[string]int) -> to make a new map with key value pairs "hello":1 
+values insertions is randomized
+
+## Structs / Stack
+A struct holds different parts of the same thing/one thing.
+    - Groups multiple related variable names called fields or members under a single name
+    - type NAME struct defines the grouped types of a structure, with field types and values
