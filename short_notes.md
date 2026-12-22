@@ -42,3 +42,4 @@ Slice exact values -> arr[1:3]
 ## map
 stores values in a key value pair manner (key:value), and retrive the values
 using the key, takes O(1) time complexity.
+make(map[string]int) -> to make a new map with key value pairs "hello":1 
