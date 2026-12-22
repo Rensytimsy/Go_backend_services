@@ -30,3 +30,15 @@ Go has no Exception.
 As a dev use the returned answers or answer to determine what you want
 reported as an error.
 nil -> it worked not-nil -> it did not work
+
+
+## Arrays in go
+arr = append(arr, value)
+declare and array -> type[]{values}
+e.g string[]{'h', 'e', 'l', 'l', 'o'}
+
+Slice exact values -> arr[1:3]
+
+## map
+stores values in a key value pair manner (key:value), and retrive the values
+using the key, takes O(1) time complexity.
