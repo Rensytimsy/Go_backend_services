@@ -1,27 +1,31 @@
 package main
 
-import "fmt"
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strconv"
+	"strings"
+)
 
-type Point struct {
-	X, Y int
+func increment(n *int) {
+	// TODO: make the int that n points at one larger
+	*n++
 }
 
 func main() {
-	var x1, y1, x2, y2 int
-	fmt.Scan(&x1)
-	fmt.Scan(&y1)
-	fmt.Scan(&x2)
-	fmt.Scan(&y2)
-	
-    p1 := Point{X: x1, Y: y1}
-    p2 := Point{X: x2, Y: y2}
-
-    dx := p2.X - p1.X
-    dy := p2.Y - p1.Y
-
-
-    squared := (dx * dx + dy * dy)
-
-
-	fmt.Println(squared)
+	r := bufio.NewReader(os.Stdin)
+	line, _ := r.ReadString('\n')
+	parts := strings.Fields(strings.TrimSpace(line))
+	nums := make([]int, 0, len(parts))
+	for _, p := range parts {
+		v, _ := strconv.Atoi(p)
+		nums = append(nums, v)
+	}
+	for i := range nums {
+		increment(&nums[i])
+	}
+	for _, v := range nums {
+		fmt.Println(v)
+	}
 }
